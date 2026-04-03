@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 instance/
 uploads/
+*.h5
+feature2/plant_disease_model.h5
