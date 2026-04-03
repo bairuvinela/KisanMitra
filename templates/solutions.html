@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>KisanMitra Solutions</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='solution.css') }}">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<!-- TOP LEFT TITLE -->
+
+<div class="top-title">
+
+<h1>🌾KisanMitra</h1>
+<p>Smart Farming Companion</p>
+
+</div>
+
+
+
+<!-- SOLUTIONS SECTION -->
+
+<section class="solutions-section">
+
+<h2>Our Solutions</h2>
+
+<p class="solution-desc">
+
+KisanMitra provides intelligent farming solutions using artificial
+intelligence and data analysis. Farmers can identify crop diseases,
+get crop recommendations, and make better decisions using weather
+and soil conditions.
+
+</p>
+
+
+<div class="features">
+
+
+<!-- CARD 1 -->
+
+<div class="feature-box">
+
+<img src="{{ url_for('static', filename='17485122018webp.jpg') }}">
+
+<h3>🌱 Crop Recommendation</h3>
+
+<p>
+Recommend the best suitable crops using soil nutrients,
+temperature, humidity and rainfall values.
+</p>
+
+<button onclick="showFeature('feature1')">
+Try Now
+</button>
+
+</div>
+
+
+
+<!-- CARD 2 -->
+
+<div class="feature-box">
+
+<img src="{{ url_for('static', filename='maxresdefault.jpg') }}">
+
+<h3>🍃 Plant Disease Detection</h3>
+
+<p>
+Upload a leaf image and detect plant diseases using
+trained machine learning models.
+</p>
+
+<button onclick="showFeature('feature2')">
+Upload Image
+</button>
+
+</div>
+
+
+
+<!-- CARD 3 -->
+
+<div class="feature-box">
+
+<img src="{{ url_for('static', filename='63-min.jpg') }}">
+
+<h3>☁ Weather Crop Advice</h3>
+
+<p>
+Analyze weather conditions and environmental data
+to recommend suitable crops.
+</p>
+
+<button onclick="showFeature('feature3')">
+Get Result
+</button>
+
+</div>
+
+</div>
+
+
+
+<!-- FEATURE OUTPUT BELOW CARDS -->
+
+<div class="feature-area">
+
+<div id="feature1" style="display:none;">
+{% include "partials/feature1.html" %}
+</div>
+
+<div id="feature2" style="display:none;">
+{% include "partials/feature2.html" %}
+</div>
+
+<div id="feature3" style="display:none;">
+{% include "partials/feature3.html" %}
+</div>
+
+</div>
+
+</section>
+
+
+
+<script>
+
+function showFeature(feature){
+
+document.getElementById("feature1").style.display="none";
+document.getElementById("feature2").style.display="none";
+document.getElementById("feature3").style.display="none";
+
+document.getElementById(feature).style.display="block";
+
+window.scrollTo({
+top:700,
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html>

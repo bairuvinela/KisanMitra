@@ -1,0 +1,284 @@
+/* ================= GLOBAL ================= */
+
+.feature1-wrap{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px 20px;
+}
+
+
+/* ================= CARD CONTAINER ================= */
+
+.feature1-wrap .container{
+    width:100%;
+    max-width:420px;
+}
+
+
+/* ================= CARD ================= */
+
+.feature1-wrap .card{
+
+    background:linear-gradient(145deg,#ffffff,#f6fff7);
+
+    border-radius:18px;
+
+    padding:40px 35px;
+
+    text-align:center;
+
+    border:1px solid #e3f2e7;
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+    transition:0.3s;
+}
+
+.feature1-wrap .card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 20px 50px rgba(0,0,0,0.12);
+}
+
+
+/* ================= ICON ================= */
+
+.header-icon{
+
+    width:70px;
+    height:70px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#4caf50,#2e7d32);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:white;
+
+    font-size:28px;
+
+    margin:auto;
+    margin-bottom:20px;
+
+    box-shadow:0 8px 20px rgba(67,160,71,0.4);
+}
+
+
+/* ================= TITLE ================= */
+
+.feature1-wrap h2{
+
+    font-family:"Plus Jakarta Sans",sans-serif;
+
+    font-size:26px;
+
+    font-weight:800;
+
+    color:#1b5e20;
+
+    margin-bottom:8px;
+}
+
+
+/* ================= SUBTITLE ================= */
+
+.subtitle{
+
+    font-size:14px;
+
+    color:#666;
+
+    margin-bottom:25px;
+}
+
+
+/* ================= BUTTON ================= */
+
+.feature1-wrap button{
+
+    background:linear-gradient(135deg,#4caf50,#2e7d32);
+
+    color:white;
+
+    border:none;
+
+    padding:12px 26px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.feature1-wrap button:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+/* ================= LOADER ================= */
+
+.loader{
+
+    display:none;
+
+    width:18px;
+    height:18px;
+
+    border:3px solid rgba(255,255,255,0.4);
+    border-top:3px solid white;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+    margin-left:8px;
+}
+
+@keyframes spin{
+
+    0%{transform:rotate(0deg)}
+
+    100%{transform:rotate(360deg)}
+
+}
+
+
+/* ================= OUTPUT ================= */
+
+#output-f1{
+
+    margin-top:25px;
+}
+
+
+/* ================= RESULT BOX ================= */
+
+.result-container{
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+
+/* ================= WEATHER STATS ================= */
+
+.stats-row{
+
+    display:flex;
+
+    gap:10px;
+
+    justify-content:space-between;
+
+    margin-bottom:18px;
+}
+
+
+/* ================= STAT CARD ================= */
+
+.stat-card{
+
+    flex:1;
+
+    background:#f4fff6;
+
+    border-radius:10px;
+
+    padding:12px;
+
+    font-size:13px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,0.05);
+}
+
+.stat-card small{
+
+    color:#777;
+}
+
+.stat-card b{
+
+    font-size:16px;
+
+    color:#2e7d32;
+}
+
+
+/* ================= PREDICTION ================= */
+
+.prediction-box{
+
+    background:linear-gradient(135deg,#e8f5e9,#f1fff4);
+
+    border-radius:12px;
+
+    padding:16px;
+
+    border:1px solid #c8e6c9;
+
+    text-align:center;
+}
+
+
+/* ================= CROP NAME ================= */
+
+.crop-name{
+
+    font-size:22px;
+
+    font-weight:800;
+
+    color:#1b5e20;
+
+    display:block;
+
+    margin-top:6px;
+    margin-bottom:8px;
+}
+
+
+/* ================= SUITABILITY ================= */
+
+.suitability-tag{
+
+    display:inline-block;
+
+    padding:6px 14px;
+
+    background:#4caf50;
+
+    color:white;
+
+    font-size:12px;
+
+    border-radius:20px;
+
+    font-weight:600;
+}
+
+
+/* ================= LOADING STATE ================= */
+
+.card.loading{
+
+    opacity:0.7;
+}

@@ -1,0 +1,451 @@
+crop,month,price,quantity,period
+Amla(Nelli Kai),Jan,4500.0,29.4,6
+Amla(Nelli Kai),Feb,4500.0,29.4,6
+Amla(Nelli Kai),Mar,4500.0,29.4,6
+Amla(Nelli Kai),Apr,4500.0,29.4,6
+Amla(Nelli Kai),May,4500.0,29.4,6
+Amla(Nelli Kai),Jun,4500.0,29.4,6
+Apple,Jan,8000.0,26.37,3
+Apple,Feb,8000.0,26.37,3
+Apple,Mar,8000.0,26.37,3
+Apple,Jan,7800.0,654.9,6
+Apple,Feb,7800.0,654.9,6
+Apple,Mar,7800.0,654.9,6
+Apple,Apr,7800.0,654.9,6
+Apple,May,7800.0,654.9,6
+Apple,Jun,7800.0,654.9,6
+Arhar(Tur/Red Gram)(Whole),Jan,10198.67,52.35,3
+Arhar(Tur/Red Gram)(Whole),Feb,10198.67,52.35,3
+Arhar(Tur/Red Gram)(Whole),Mar,10198.67,52.35,3
+Arhar(Tur/Red Gram)(Whole),Jan,6555.4,33.46,6
+Arhar(Tur/Red Gram)(Whole),Feb,6555.4,33.46,6
+Arhar(Tur/Red Gram)(Whole),Mar,6555.4,33.46,6
+Arhar(Tur/Red Gram)(Whole),Apr,6555.4,33.46,6
+Arhar(Tur/Red Gram)(Whole),May,6555.4,33.46,6
+Arhar(Tur/Red Gram)(Whole),Jun,6555.4,33.46,6
+Banana - Green,Jan,2000.0,1.8,3
+Banana - Green,Feb,2000.0,1.8,3
+Banana - Green,Mar,2000.0,1.8,3
+Banana - Green,Jan,1550.0,5.3,6
+Banana - Green,Feb,1550.0,5.3,6
+Banana - Green,Mar,1550.0,5.3,6
+Banana - Green,Apr,1550.0,5.3,6
+Banana - Green,May,1550.0,5.3,6
+Banana - Green,Jun,1550.0,5.3,6
+Beetroot,Jan,1583.33,45.4,3
+Beetroot,Feb,1583.33,45.4,3
+Beetroot,Mar,1583.33,45.4,3
+Beetroot,Jan,3462.5,113.1,6
+Beetroot,Feb,3462.5,113.1,6
+Beetroot,Mar,3462.5,113.1,6
+Beetroot,Apr,3462.5,113.1,6
+Beetroot,May,3462.5,113.1,6
+Beetroot,Jun,3462.5,113.1,6
+Bhindi(Ladies Finger),Jan,2350.0,83.6,3
+Bhindi(Ladies Finger),Feb,2350.0,83.6,3
+Bhindi(Ladies Finger),Mar,2350.0,83.6,3
+Bhindi(Ladies Finger),Jan,2787.5,85.0,6
+Bhindi(Ladies Finger),Feb,2787.5,85.0,6
+Bhindi(Ladies Finger),Mar,2787.5,85.0,6
+Bhindi(Ladies Finger),Apr,2787.5,85.0,6
+Bhindi(Ladies Finger),May,2787.5,85.0,6
+Bhindi(Ladies Finger),Jun,2787.5,85.0,6
+Bitter gourd,Jan,2791.67,50.5,3
+Bitter gourd,Feb,2791.67,50.5,3
+Bitter gourd,Mar,2791.67,50.5,3
+Bitter gourd,Jan,2675.0,130.9,6
+Bitter gourd,Feb,2675.0,130.9,6
+Bitter gourd,Mar,2675.0,130.9,6
+Bitter gourd,Apr,2675.0,130.9,6
+Bitter gourd,May,2675.0,130.9,6
+Bitter gourd,Jun,2675.0,130.9,6
+Black Gram(Urd Beans)(Whole),Jan,4672.0,20.85,6
+Black Gram(Urd Beans)(Whole),Feb,4672.0,20.85,6
+Black Gram(Urd Beans)(Whole),Mar,4672.0,20.85,6
+Black Gram(Urd Beans)(Whole),Apr,4672.0,20.85,6
+Black Gram(Urd Beans)(Whole),May,4672.0,20.85,6
+Black Gram(Urd Beans)(Whole),Jun,4672.0,20.85,6
+Bottle gourd,Jan,700.0,36.2,3
+Bottle gourd,Feb,700.0,36.2,3
+Bottle gourd,Mar,700.0,36.2,3
+Bottle gourd,Jan,850.0,136.3,6
+Bottle gourd,Feb,850.0,136.3,6
+Bottle gourd,Mar,850.0,136.3,6
+Bottle gourd,Apr,850.0,136.3,6
+Bottle gourd,May,850.0,136.3,6
+Bottle gourd,Jun,850.0,136.3,6
+Brinjal,Jan,1625.0,74.45,3
+Brinjal,Feb,1625.0,74.45,3
+Brinjal,Mar,1625.0,74.45,3
+Brinjal,Jan,2675.0,129.35,6
+Brinjal,Feb,2675.0,129.35,6
+Brinjal,Mar,2675.0,129.35,6
+Brinjal,Apr,2675.0,129.35,6
+Brinjal,May,2675.0,129.35,6
+Brinjal,Jun,2675.0,129.35,6
+Cabbage,Jan,950.0,142.0,3
+Cabbage,Feb,950.0,142.0,3
+Cabbage,Mar,950.0,142.0,3
+Cabbage,Jan,1650.0,228.0,6
+Cabbage,Feb,1650.0,228.0,6
+Cabbage,Mar,1650.0,228.0,6
+Cabbage,Apr,1650.0,228.0,6
+Cabbage,May,1650.0,228.0,6
+Cabbage,Jun,1650.0,228.0,6
+Capsicum,Jan,2500.0,83.3,3
+Capsicum,Feb,2500.0,83.3,3
+Capsicum,Mar,2500.0,83.3,3
+Capsicum,Jan,4250.0,192.6,6
+Capsicum,Feb,4250.0,192.6,6
+Capsicum,Mar,4250.0,192.6,6
+Capsicum,Apr,4250.0,192.6,6
+Capsicum,May,4250.0,192.6,6
+Capsicum,Jun,4250.0,192.6,6
+Carrot,Jan,1850.0,252.0,3
+Carrot,Feb,1850.0,252.0,3
+Carrot,Mar,1850.0,252.0,3
+Carrot,Jan,4100.0,214.3,6
+Carrot,Feb,4100.0,214.3,6
+Carrot,Mar,4100.0,214.3,6
+Carrot,Apr,4100.0,214.3,6
+Carrot,May,4100.0,214.3,6
+Carrot,Jun,4100.0,214.3,6
+Castor Seed,Jan,5839.0,22.3,6
+Castor Seed,Feb,5839.0,22.3,6
+Castor Seed,Mar,5839.0,22.3,6
+Castor Seed,Apr,5839.0,22.3,6
+Castor Seed,May,5839.0,22.3,6
+Castor Seed,Jun,5839.0,22.3,6
+Cauliflower,Jan,1200.0,35.7,3
+Cauliflower,Feb,1200.0,35.7,3
+Cauliflower,Mar,1200.0,35.7,3
+Cauliflower,Jan,2000.0,29.84,6
+Cauliflower,Feb,2000.0,29.84,6
+Cauliflower,Mar,2000.0,29.84,6
+Cauliflower,Apr,2000.0,29.84,6
+Cauliflower,May,2000.0,29.84,6
+Cauliflower,Jun,2000.0,29.84,6
+Chow Chow,Jan,900.0,1.8,3
+Chow Chow,Feb,900.0,1.8,3
+Chow Chow,Mar,900.0,1.8,3
+Chow Chow,Jan,900.0,5.9,6
+Chow Chow,Feb,900.0,5.9,6
+Chow Chow,Mar,900.0,5.9,6
+Chow Chow,Apr,900.0,5.9,6
+Chow Chow,May,900.0,5.9,6
+Chow Chow,Jun,900.0,5.9,6
+Cluster beans,Jan,2600.0,49.7,3
+Cluster beans,Feb,2600.0,49.7,3
+Cluster beans,Mar,2600.0,49.7,3
+Cluster beans,Jan,3800.0,25.1,6
+Cluster beans,Feb,3800.0,25.1,6
+Cluster beans,Mar,3800.0,25.1,6
+Cluster beans,Apr,3800.0,25.1,6
+Cluster beans,May,3800.0,25.1,6
+Cluster beans,Jun,3800.0,25.1,6
+Colacasia,Jan,1200.0,12.0,3
+Colacasia,Feb,1200.0,12.0,3
+Colacasia,Mar,1200.0,12.0,3
+Colacasia,Jan,2025.0,21.5,6
+Colacasia,Feb,2025.0,21.5,6
+Colacasia,Mar,2025.0,21.5,6
+Colacasia,Apr,2025.0,21.5,6
+Colacasia,May,2025.0,21.5,6
+Colacasia,Jun,2025.0,21.5,6
+Cotton,Jan,7650.12,2325.48,3
+Cotton,Feb,7650.12,2325.48,3
+Cotton,Mar,7650.12,2325.48,3
+Cotton,Jan,6850.45,1789.66,6
+Cotton,Feb,6850.45,1789.66,6
+Cotton,Mar,6850.45,1789.66,6
+Cotton,Apr,6850.45,1789.66,6
+Cotton,May,6850.45,1789.66,6
+Cotton,Jun,6850.45,1789.66,6
+Cucumbar(Kheera),Jan,2000.0,7.9,3
+Cucumbar(Kheera),Feb,2000.0,7.9,3
+Cucumbar(Kheera),Mar,2000.0,7.9,3
+Cucumbar(Kheera),Jan,1625.0,76.9,6
+Cucumbar(Kheera),Feb,1625.0,76.9,6
+Cucumbar(Kheera),Mar,1625.0,76.9,6
+Cucumbar(Kheera),Apr,1625.0,76.9,6
+Cucumbar(Kheera),May,1625.0,76.9,6
+Cucumbar(Kheera),Jun,1625.0,76.9,6
+Drumstick,Jan,18000.0,2.8,3
+Drumstick,Feb,18000.0,2.8,3
+Drumstick,Mar,18000.0,2.8,3
+Drumstick,Jan,7000.0,53.7,6
+Drumstick,Feb,7000.0,53.7,6
+Drumstick,Mar,7000.0,53.7,6
+Drumstick,Apr,7000.0,53.7,6
+Drumstick,May,7000.0,53.7,6
+Drumstick,Jun,7000.0,53.7,6
+Dry Chillies,Jan,11500.0,13.5,3
+Dry Chillies,Feb,11500.0,13.5,3
+Dry Chillies,Mar,11500.0,13.5,3
+Dry Chillies,Jan,9500.0,290.4,6
+Dry Chillies,Feb,9500.0,290.4,6
+Dry Chillies,Mar,9500.0,290.4,6
+Dry Chillies,Apr,9500.0,290.4,6
+Dry Chillies,May,9500.0,290.4,6
+Dry Chillies,Jun,9500.0,290.4,6
+Field Pea,Jan,1500.0,133.7,3
+Field Pea,Feb,1500.0,133.7,3
+Field Pea,Mar,1500.0,133.7,3
+Field Pea,Jan,4000.0,122.8,6
+Field Pea,Feb,4000.0,122.8,6
+Field Pea,Mar,4000.0,122.8,6
+Field Pea,Apr,4000.0,122.8,6
+Field Pea,May,4000.0,122.8,6
+Field Pea,Jun,4000.0,122.8,6
+French Beans(Frasbean),Jan,2250.0,35.9,3
+French Beans(Frasbean),Feb,2250.0,35.9,3
+French Beans(Frasbean),Mar,2250.0,35.9,3
+French Beans(Frasbean),Jan,4600.0,77.0,6
+French Beans(Frasbean),Feb,4600.0,77.0,6
+French Beans(Frasbean),Mar,4600.0,77.0,6
+French Beans(Frasbean),Apr,4600.0,77.0,6
+French Beans(Frasbean),May,4600.0,77.0,6
+French Beans(Frasbean),Jun,4600.0,77.0,6
+Garlic,Jan,7000.0,11.2,3
+Garlic,Feb,7000.0,11.2,3
+Garlic,Mar,7000.0,11.2,3
+Garlic,Jan,4500.0,16.0,6
+Garlic,Feb,4500.0,16.0,6
+Garlic,Mar,4500.0,16.0,6
+Garlic,Apr,4500.0,16.0,6
+Garlic,May,4500.0,16.0,6
+Garlic,Jun,4500.0,16.0,6
+Ginger(Green),Jan,3250.0,30.6,3
+Ginger(Green),Feb,3250.0,30.6,3
+Ginger(Green),Mar,3250.0,30.6,3
+Ginger(Dry),Jan,4500.0,47.1,6
+Ginger(Dry),Feb,4500.0,47.1,6
+Ginger(Dry),Mar,4500.0,47.1,6
+Ginger(Dry),Apr,4500.0,47.1,6
+Ginger(Dry),May,4500.0,47.1,6
+Ginger(Dry),Jun,4500.0,47.1,6
+Grapes,Jan,3125.0,4.4,3
+Grapes,Feb,3125.0,4.4,3
+Grapes,Mar,3125.0,4.4,3
+Grapes,Jan,9733.33,19.6,6
+Grapes,Feb,9733.33,19.6,6
+Grapes,Mar,9733.33,19.6,6
+Grapes,Apr,9733.33,19.6,6
+Grapes,May,9733.33,19.6,6
+Grapes,Jun,9733.33,19.6,6
+Green Chilli,Jan,3250.0,124.4,3
+Green Chilli,Feb,3250.0,124.4,3
+Green Chilli,Mar,3250.0,124.4,3
+Green Chilli,Jan,2850.0,303.0,6
+Green Chilli,Feb,2850.0,303.0,6
+Green Chilli,Mar,2850.0,303.0,6
+Green Chilli,Apr,2850.0,303.0,6
+Green Chilli,May,2850.0,303.0,6
+Green Chilli,Jun,2850.0,303.0,6
+Green Gram(Moong)(Whole),Jan,4500.0,13.4,6
+Green Gram(Moong)(Whole),Feb,4500.0,13.4,6
+Green Gram(Moong)(Whole),Mar,4500.0,13.4,6
+Green Gram(Moong)(Whole),Apr,4500.0,13.4,6
+Green Gram(Moong)(Whole),May,4500.0,13.4,6
+Green Gram(Moong)(Whole),Jun,4500.0,13.4,6
+Guava,Jan,2500.0,14.5,3
+Guava,Feb,2500.0,14.5,3
+Guava,Mar,2500.0,14.5,3
+Guava,Jan,2750.0,85.8,6
+Guava,Feb,2750.0,85.8,6
+Guava,Mar,2750.0,85.8,6
+Guava,Apr,2750.0,85.8,6
+Guava,May,2750.0,85.8,6
+Guava,Jun,2750.0,85.8,6
+Jasmine,Jan,78000.0,0.42,3
+Jasmine,Feb,78000.0,0.42,3
+Jasmine,Mar,78000.0,0.42,3
+Jasmine,Jan,660.0,2.75,6
+Jasmine,Feb,660.0,2.75,6
+Jasmine,Mar,660.0,2.75,6
+Jasmine,Apr,660.0,2.75,6
+Jasmine,May,660.0,2.75,6
+Jasmine,Jun,660.0,2.75,6
+Kinnow,Jan,5750.0,58.42,3
+Kinnow,Feb,5750.0,58.42,3
+Kinnow,Mar,5750.0,58.42,3
+Kinnow,Jan,4000.0,11.0,6
+Kinnow,Feb,4000.0,11.0,6
+Kinnow,Mar,4000.0,11.0,6
+Kinnow,Apr,4000.0,11.0,6
+Kinnow,May,4000.0,11.0,6
+Kinnow,Jun,4000.0,11.0,6
+Maize,Jan,2175.33,252.45,3
+Maize,Feb,2175.33,252.45,3
+Maize,Mar,2175.33,252.45,3
+Maize,Jan,1789.25,2456.78,6
+Maize,Feb,1789.25,2456.78,6
+Maize,Mar,1789.25,2456.78,6
+Maize,Apr,1789.25,2456.78,6
+Maize,May,1789.25,2456.78,6
+Maize,Jun,1789.25,2456.78,6
+Mango,Jan,2222.24,2.52,3
+Mango,Feb,2222.24,2.52,3
+Mango,Mar,2222.24,2.52,3
+Mango,Jan,2200.0,6.5,6
+Mango,Feb,2200.0,6.5,6
+Mango,Mar,2200.0,6.5,6
+Mango,Apr,2200.0,6.5,6
+Mango,May,2200.0,6.5,6
+Mango,Jun,2200.0,6.5,6
+Mousambi(Sweet Lime),Jan,1000.0,181.0,3
+Mousambi(Sweet Lime),Feb,1000.0,181.0,3
+Mousambi(Sweet Lime),Mar,1000.0,181.0,3
+Mousambi(Sweet Lime),Jan,1300.0,181.5,6
+Mousambi(Sweet Lime),Feb,1300.0,181.5,6
+Mousambi(Sweet Lime),Mar,1300.0,181.5,6
+Mousambi(Sweet Lime),Apr,1300.0,181.5,6
+Mousambi(Sweet Lime),May,1300.0,181.5,6
+Mousambi(Sweet Lime),Jun,1300.0,181.5,6
+Onion,Jan,1450.0,761.8,3
+Onion,Feb,1450.0,761.8,3
+Onion,Mar,1450.0,761.8,3
+Onion,Jan,1400.0,1181.2,6
+Onion,Feb,1400.0,1181.2,6
+Onion,Mar,1400.0,1181.2,6
+Onion,Apr,1400.0,1181.2,6
+Onion,May,1400.0,1181.2,6
+Onion,Jun,1400.0,1181.2,6
+Orange,Jan,3000.0,2.0,3
+Orange,Feb,3000.0,2.0,3
+Orange,Mar,3000.0,2.0,3
+Orange,Jan,2250.0,298.8,6
+Orange,Feb,2250.0,298.8,6
+Orange,Mar,2250.0,298.8,6
+Orange,Apr,2250.0,298.8,6
+Orange,May,2250.0,298.8,6
+Orange,Jun,2250.0,298.8,6
+Papaya,Jan,1400.0,630.0,3
+Papaya,Feb,1400.0,630.0,3
+Papaya,Mar,1400.0,630.0,3
+Papaya,Jan,600.0,100.9,6
+Papaya,Feb,600.0,100.9,6
+Papaya,Mar,600.0,100.9,6
+Papaya,Apr,600.0,100.9,6
+Papaya,May,600.0,100.9,6
+Papaya,Jun,600.0,100.9,6
+Paddy(Common),Jan,2425.67,892.45,3
+Paddy(Common),Feb,2425.67,892.45,3
+Paddy(Common),Mar,2425.67,892.45,3
+Paddy(Common),Jan,2150.8,3124.32,6
+Paddy(Common),Feb,2150.8,3124.32,6
+Paddy(Common),Mar,2150.8,3124.32,6
+Paddy(Common),Apr,2150.8,3124.32,6
+Paddy(Common),May,2150.8,3124.32,6
+Paddy(Common),Jun,2150.8,3124.32,6
+Pomegranate,Jan,2500.0,36.0,3
+Pomegranate,Feb,2500.0,36.0,3
+Pomegranate,Mar,2500.0,36.0,3
+Pomegranate,Jan,7000.0,156.9,6
+Pomegranate,Feb,7000.0,156.9,6
+Pomegranate,Mar,7000.0,156.9,6
+Pomegranate,Apr,7000.0,156.9,6
+Pomegranate,May,7000.0,156.9,6
+Pomegranate,Jun,7000.0,156.9,6
+Potato,Jan,1250.0,390.9,3
+Potato,Feb,1250.0,390.9,3
+Potato,Mar,1250.0,390.9,3
+Potato,Jan,2000.0,803.25,6
+Potato,Feb,2000.0,803.25,6
+Potato,Mar,2000.0,803.25,6
+Potato,Apr,2000.0,803.25,6
+Potato,May,2000.0,803.25,6
+Potato,Jun,2000.0,803.25,6
+Pumpkin,Jan,1050.0,26.2,3
+Pumpkin,Feb,1050.0,26.2,3
+Pumpkin,Mar,1050.0,26.2,3
+Pumpkin,Jan,1900.0,46.4,6
+Pumpkin,Feb,1900.0,46.4,6
+Pumpkin,Mar,1900.0,46.4,6
+Pumpkin,Apr,1900.0,46.4,6
+Pumpkin,May,1900.0,46.4,6
+Pumpkin,Jun,1900.0,46.4,6
+Ridgeguard(Tori),Jan,2200.0,60.8,3
+Ridgeguard(Tori),Feb,2200.0,60.8,3
+Ridgeguard(Tori),Mar,2200.0,60.8,3
+Ridgeguard(Tori),Jan,2450.0,97.3,6
+Ridgeguard(Tori),Feb,2450.0,97.3,6
+Ridgeguard(Tori),Mar,2450.0,97.3,6
+Ridgeguard(Tori),Apr,2450.0,97.3,6
+Ridgeguard(Tori),May,2450.0,97.3,6
+Ridgeguard(Tori),Jun,2450.0,97.3,6
+Sesamum(Sesame,Gingelly,Til),Jan,8669.0,5.36,6
+Sesamum(Sesame,Gingelly,Til),Feb,8669.0,5.36,6
+Sesamum(Sesame,Gingelly,Til),Mar,8669.0,5.36,6
+Sesamum(Sesame,Gingelly,Til),Apr,8669.0,5.36,6
+Sesamum(Sesame,Gingelly,Til),May,8669.0,5.36,6
+Sesamum(Sesame,Gingelly,Til),Jun,8669.0,5.36,6
+Snakeguard,Jan,1050.0,0.4,3
+Snakeguard,Feb,1050.0,0.4,3
+Snakeguard,Mar,1050.0,0.4,3
+Snakeguard,Jan,1250.0,2.7,6
+Snakeguard,Feb,1250.0,2.7,6
+Snakeguard,Mar,1250.0,2.7,6
+Snakeguard,Apr,1250.0,2.7,6
+Snakeguard,May,1250.0,2.7,6
+Snakeguard,Jun,1250.0,2.7,6
+Soyabean,Jan,4793.5,73.89,3
+Soyabean,Feb,4793.5,73.89,3
+Soyabean,Mar,4793.5,73.89,3
+Soyabean,Jan,4297.0,585.49,6
+Soyabean,Feb,4297.0,585.49,6
+Soyabean,Mar,4297.0,585.49,6
+Soyabean,Apr,4297.0,585.49,6
+Soyabean,May,4297.0,585.49,6
+Soyabean,Jun,4297.0,585.49,6
+Sweet Potato,Jan,1750.0,52.1,3
+Sweet Potato,Feb,1750.0,52.1,3
+Sweet Potato,Mar,1750.0,52.1,3
+Sweet Potato,Jan,2600.0,43.65,6
+Sweet Potato,Feb,2600.0,43.65,6
+Sweet Potato,Mar,2600.0,43.65,6
+Sweet Potato,Apr,2600.0,43.65,6
+Sweet Potato,May,2600.0,43.65,6
+Sweet Potato,Jun,2600.0,43.65,6
+Tomato,Jan,2150.0,392.8,3
+Tomato,Feb,2150.0,392.8,3
+Tomato,Mar,2150.0,392.8,3
+Tomato,Jan,2150.0,1180.84,6
+Tomato,Feb,2150.0,1180.84,6
+Tomato,Mar,2150.0,1180.84,6
+Tomato,Apr,2150.0,1180.84,6
+Tomato,May,2150.0,1180.84,6
+Tomato,Jun,2150.0,1180.84,6
+Turmeric,Jan,14000.0,2.5,6
+Turmeric,Feb,14000.0,2.5,6
+Turmeric,Mar,14000.0,2.5,6
+Turmeric,Apr,14000.0,2.5,6
+Turmeric,May,14000.0,2.5,6
+Turmeric,Jun,14000.0,2.5,6
+Water Melon,Jan,600.0,480.0,3
+Water Melon,Feb,600.0,480.0,3
+Water Melon,Mar,600.0,480.0,3
+Water Melon,Jan,800.0,146.3,6
+Water Melon,Feb,800.0,146.3,6
+Water Melon,Mar,800.0,146.3,6
+Water Melon,Apr,800.0,146.3,6
+Water Melon,May,800.0,146.3,6
+Water Melon,Jun,800.0,146.3,6
+Wood,Jan,420.0,32.0,3
+Wood,Feb,420.0,32.0,3
+Wood,Mar,420.0,32.0,3
+Wood,Jan,510.0,97.0,6
+Wood,Feb,510.0,97.0,6
+Wood,Mar,510.0,97.0,6
+Wood,Apr,510.0,97.0,6
+Wood,May,510.0,97.0,6
+Wood,Jun,510.0,97.0,6
+Yam(Ratalu),Jan,2500.0,3.6,3
+Yam(Ratalu),Feb,2500.0,3.6,3
+Yam(Ratalu),Mar,2500.0,3.6,3
+Yam(Ratalu),Jan,3500.0,19.5,6
+Yam(Ratalu),Feb,3500.0,19.5,6
+Yam(Ratalu),Mar,3500.0,19.5,6
+Yam(Ratalu),Apr,3500.0,19.5,6
+Yam(Ratalu),May,3500.0,19.5,6
+Yam(Ratalu),Jun,3500.0,19.5,6

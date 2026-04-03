@@ -1,0 +1,286 @@
+
+
+<!-- Toastify -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+<style>
+
+body{
+font-family:Segoe UI, sans-serif;
+background:#f6f7fb;
+padding:40px;
+}
+
+/* main container */
+
+.feature3-container{
+max-width:600px;
+background:white;
+padding:25px;
+border-radius:14px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* slider */
+
+.slider-box{
+margin-bottom:18px;
+}
+
+.slider-box label{
+font-weight:600;
+display:flex;
+justify-content:space-between;
+margin-bottom:5px;
+}
+
+input[type=range]{
+width:100%;
+accent-color:rgb(105, 8, 143);
+}
+
+/* button */
+
+button{
+width:100%;
+padding:12px;
+background:black;
+color:white;
+border:none;
+border-radius:8px;
+font-weight:600;
+cursor:pointer;
+}
+
+button:hover{
+background:#333;
+}
+
+/* result container */
+
+.result-box{
+margin-top:20px;
+display:none;
+}
+
+/* AI card */
+
+.ai-result-card{
+background:white;
+border-radius:14px;
+padding:18px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.ai-title{
+font-size:14px;
+color:#666;
+margin-bottom:10px;
+}
+
+.crop-row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.crop-name{
+font-size:22px;
+font-weight:700;
+color:#2f5cff;
+}
+
+.confidence-badge{
+background:#f1f1f1;
+padding:6px 10px;
+border-radius:8px;
+font-size:13px;
+}
+
+.confidence-bar{
+height:8px;
+width:100%;
+background:#e5e5e5;
+border-radius:6px;
+margin:12px 0;
+}
+
+.confidence-fill{
+height:100%;
+background:#111;
+border-radius:6px;
+}
+
+.key-box{
+background:#eef3ff;
+padding:14px;
+border-radius:10px;
+}
+
+.key-title{
+font-weight:600;
+margin-bottom:8px;
+}
+
+.key-item{
+font-size:14px;
+margin:6px 0;
+color:#333;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>🌾 ML Recommendation</h2>
+<h4>Machine Learning parameters</h4>
+<p>Enter precise farming parameters for AI-powered recommendations</p>
+<br>
+
+<div class="feature3-container">
+
+<div class="slider-box">
+<label>Nitrogen (N): <span id="nVal">50</span></label>
+<input type="range" id="n" min="0" max="140" value="50">
+</div>
+
+<div class="slider-box">
+<label>Phosphorus (P): <span id="pVal">50</span></label>
+<input type="range" id="p" min="5" max="145" value="50">
+</div>
+
+<div class="slider-box">
+<label>Potassium (K): <span id="kVal">50</span></label>
+<input type="range" id="k" min="5" max="205" value="50">
+</div>
+
+<div class="slider-box">
+<label>Temperature (°C): <span id="tempVal">25</span></label>
+<input type="range" id="temp" min="8" max="45" value="25">
+</div>
+
+<div class="slider-box">
+<label>Humidity (%): <span id="humVal">60</span></label>
+<input type="range" id="hum" min="10" max="100" value="60">
+</div>
+
+<div class="slider-box">
+<label>Soil pH: <span id="phVal">6.5</span></label>
+<input type="range" id="ph" min="3.5" max="10" step="0.1" value="6.5">
+</div>
+
+<div class="slider-box">
+<label>Rainfall (mm): <span id="rainVal">100</span></label>
+<input type="range" id="rain" min="20" max="300" value="100">
+</div>
+
+<button onclick="predictCrop()">Get ML Recommendation</button>
+
+<div id="feature3Result" class="result-box"></div>
+
+</div>
+
+
+<script>
+
+/* slider value display */
+
+function updateSlider(id,val){
+
+const slider=document.getElementById(id)
+const display=document.getElementById(val)
+
+display.innerText=slider.value
+
+slider.oninput=function(){
+display.innerText=this.value
+}
+
+}
+
+updateSlider("n","nVal")
+updateSlider("p","pVal")
+updateSlider("k","kVal")
+updateSlider("temp","tempVal")
+updateSlider("hum","humVal")
+updateSlider("ph","phVal")
+updateSlider("rain","rainVal")
+
+
+/* prediction */
+
+async function predictCrop(){
+
+const box=document.getElementById("feature3Result")
+
+box.style.display="block"
+box.innerHTML="⚙ Processing ML Model..."
+
+const data={
+n:document.getElementById("n").value,
+p:document.getElementById("p").value,
+k:document.getElementById("k").value,
+temp:document.getElementById("temp").value,
+hum:document.getElementById("hum").value,
+ph:document.getElementById("ph").value,
+rain:document.getElementById("rain").value
+}
+
+const res=await fetch("/run-feature3",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify(data)
+})
+
+const result=await res.json()
+
+box.innerHTML=`
+
+<div class="ai-result-card">
+
+<div class="ai-title">📈 AI Recommendation</div>
+
+<div class="crop-row">
+<div class="crop-name">${result.crop}</div>
+<div class="confidence-badge">${result.confidence}% confidence</div>
+</div>
+
+<div class="confidence-bar">
+<div class="confidence-fill" style="width:${result.confidence}%"></div>
+</div>
+
+<div class="key-box">
+
+<div class="key-title">Key Factors:</div>
+
+<div class="key-item">✔ Moderate temperature and humidity ideal for ${result.crop}</div>
+
+<div class="key-item">✔ Good humidity levels</div>
+
+<div class="key-item">✔ Ideal pH range</div>
+
+</div>
+
+</div>
+`
+
+
+Toastify({
+text:"✔ ML Recommendation Generated",
+duration:3000,
+gravity:"top",
+position:"right",
+backgroundColor:"white",
+style:{
+color:"black",
+border:"1px solid #ddd"
+}
+}).showToast()
+
+}
+
+</script>
+
+

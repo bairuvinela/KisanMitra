@@ -1,0 +1,491 @@
+<!-- ================= Feature 1 ================= -->
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== Feature Wrapper ===== */
+
+.feature1-wrap{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    padding:60px 20px;
+}
+
+
+/* ===== Container ===== */
+
+.feature1-wrap .container{
+    width:100%;
+    max-width:520px;
+}
+
+
+/* ===== Card ===== */
+
+.feature1-wrap .card{
+
+    background:linear-gradient(145deg,#ffffff,#f6fff7);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 20px 45px rgba(0,0,0,0.08);
+
+    border:1px solid #e7f4ea;
+
+    transition:0.3s;
+}
+
+.feature1-wrap .card:hover{
+    transform:translateY(-6px);
+}
+
+
+/* ===== Header Icon ===== */
+
+.header-icon{
+
+    width:70px;
+    height:70px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#43a047,#2e7d32);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:white;
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+/* ===== Title ===== */
+
+.feature1-wrap h2{
+
+    font-family:"Plus Jakarta Sans",sans-serif;
+
+    font-size:26px;
+
+    font-weight:800;
+
+    color:#1b5e20;
+
+    margin-bottom:6px;
+}
+
+
+/* ===== Subtitle ===== */
+
+.subtitle{
+
+    font-size:14px;
+
+    color:#666;
+
+    margin-bottom:25px;
+}
+
+
+/* ===== Button ===== */
+
+.feature1-wrap button{
+
+    background:linear-gradient(135deg,#4caf50,#2e7d32);
+
+    color:white;
+
+    border:none;
+
+    padding:13px 26px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.feature1-wrap button:hover{
+    transform:scale(1.05);
+}
+
+
+/* ===== Loader ===== */
+
+.loader{
+
+    display:none;
+
+    width:16px;
+    height:16px;
+
+    border:3px solid rgba(255,255,255,0.3);
+    border-top:3px solid white;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+    margin-left:8px;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg)}
+100%{transform:rotate(360deg)}
+}
+
+
+/* ===== Output Section ===== */
+
+#output-f1{
+    margin-top:30px;
+}
+
+
+/* ===== Result Container ===== */
+
+.result-container{
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+
+/* ===== Stats Row ===== */
+
+.stats-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:10px;
+
+    margin-bottom:20px;
+}
+
+
+/* ===== Stat Card ===== */
+
+.stat-card{
+
+    flex:1;
+
+    background:#f6fff7;
+
+    border-radius:10px;
+
+    padding:12px;
+
+    font-size:13px;
+
+    text-align:center;
+
+    box-shadow:0 3px 10px rgba(0,0,0,0.05);
+}
+
+.stat-card small{
+    color:#777;
+}
+
+.stat-card b{
+
+    font-size:16px;
+
+    color:#2e7d32;
+}
+
+
+/* ===== Prediction Box ===== */
+
+.prediction-box{
+
+    background:linear-gradient(135deg,#e8f5e9,#f1fff4);
+
+    border-radius:12px;
+
+    padding:18px;
+
+    text-align:center;
+
+    border:1px solid #c8e6c9;
+}
+
+
+/* ===== Crop Name ===== */
+
+.crop-name{
+
+    font-size:22px;
+
+    font-weight:800;
+
+    color:#1b5e20;
+
+    display:block;
+
+    margin-top:6px;
+
+    margin-bottom:8px;
+}
+
+
+/* ===== Suitability ===== */
+
+.suitability-tag{
+
+    display:inline-block;
+
+    padding:6px 12px;
+
+    background:#4caf50;
+
+    color:white;
+
+    font-size:12px;
+
+    border-radius:20px;
+
+    font-weight:600;
+}
+
+
+/* ===== Quick Tips ===== */
+
+.tips-box{
+
+    margin-top:18px;
+
+    background:#f8fff9;
+
+    border-radius:10px;
+
+    padding:14px;
+
+    border:1px solid #d8f0dc;
+
+    text-align:left;
+}
+
+.tips-box h4{
+
+    font-size:14px;
+
+    margin-bottom:8px;
+
+    color:#2e7d32;
+}
+
+.tips-box ul{
+
+    padding-left:18px;
+}
+
+.tips-box li{
+
+    font-size:13px;
+
+    margin-bottom:6px;
+
+    color:#444;
+}
+
+</style>
+
+
+<div class="feature1-wrap">
+
+<div class="container">
+
+<div class="card">
+
+<div class="header-icon">🌾</div>
+
+<h2>CropWise AI</h2>
+
+<p class="subtitle">
+Analyze soil and weather in real-time for the perfect harvest
+</p>
+
+
+<button onclick="getMyLocationFeature1()">
+
+<span id="btn-text-f1">Detect My Environment</span>
+
+<span id="loading-text-f1" style="display:none;">Analyzing soil & weather...</span>
+
+<span class="loader" id="loader-f1"></span>
+
+</button>
+
+
+<div id="output-f1"></div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+function getMyLocationFeature1(){
+
+const output = document.getElementById("output-f1");
+const btnText = document.getElementById("btn-text-f1");
+const loadingText = document.getElementById("loading-text-f1");
+const loader = document.getElementById("loader-f1");
+
+
+btnText.style.display="none";
+loadingText.style.display="inline";
+loader.style.display="inline-block";
+
+
+if(!navigator.geolocation){
+alert("Geolocation not supported");
+resetBtn();
+return;
+}
+
+
+navigator.geolocation.getCurrentPosition(
+
+function(position){
+
+const lat = position.coords.latitude;
+const lon = position.coords.longitude;
+
+fetch("/run-feature1",{
+
+method:"POST",
+
+headers:{ "Content-Type":"application/json" },
+
+body:JSON.stringify({latitude:lat,longitude:lon})
+
+})
+
+.then(res=>res.json())
+
+.then(data=>{
+
+resetBtn();
+
+if(data.error){
+output.innerHTML="<p style='color:red'>"+data.error+"</p>";
+return;
+}
+
+output.innerHTML=`
+
+<div class="result-container">
+
+<p>📍 ${data.district}</p>
+
+<div class="stats-row">
+
+<div class="stat-card">
+<small>Temperature</small><br>
+<b>${data.temperature}°C</b>
+</div>
+
+<div class="stat-card">
+<small>Humidity</small><br>
+<b>${data.humidity}%</b>
+</div>
+
+<div class="stat-card">
+<small>Rainfall</small><br>
+<b>${data.rainfall} mm</b>
+</div>
+
+</div>
+
+
+<div class="prediction-box">
+
+<div style="font-size:12px;font-weight:800;color:#4caf50">
+Recommended Crop
+</div>
+
+<span class="crop-name">
+${data.predicted_crop}
+</span>
+
+<div class="suitability-tag">
+${data.suitability}
+</div>
+
+</div>
+
+
+<div class="tips-box">
+
+<h4>🌱 Quick Tips</h4>
+
+<ul>
+<li>Monitor soil moisture levels for optimal irrigation</li>
+<li>Weather forecast shows rain next week — adjust pesticide schedule</li>
+<li>Market prices for vegetables are trending upward</li>
+</ul>
+
+</div>
+
+</div>
+
+`;
+
+})
+
+.catch(()=>{
+resetBtn();
+output.innerHTML="<p style='color:red'>Server error</p>";
+});
+
+},
+
+function(){
+alert("Location permission denied");
+resetBtn();
+}
+
+);
+
+
+function resetBtn(){
+
+btnText.style.display="inline";
+loadingText.style.display="none";
+loader.style.display="none";
+
+}
+
+}
+
+</script>

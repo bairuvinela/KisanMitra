@@ -1,0 +1,55 @@
+*{ margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; } 
+body{ width:100vw; height:100vh; overflow:hidden; }
+ /* ================= Page frame ================= */ 
+ .logo-container{ display:flex; align-items:center; /* vertical alignment */ gap:1px; 
+    /* space between icon and text */ } 
+    .logo{ font-size:25px; font-weight:bold; color:#000000; } 
+    .logo-container h1{ margin:0; }
+     .page-frame{ width:100vw; height:100vh; border-radius:22px; overflow:hidden; } 
+     /* ================= Navbar ================= */
+      nav{ height:90px; padding:0 60px; display:flex; align-items:center; justify-content:space-between; }
+      /* .logo{ font-weight:800; font-size:22px; } */ 
+      nav ul{ list-style:none; display:flex; gap:26px; }
+       nav li{ font-size:14px; font-weight:600; } 
+       .nav-btns button{ padding:10px 18px; border-radius:10px; border:1.5px solid #22c55e; background:#fff; font-weight:700; cursor:pointer; }
+        .nav-btns .signup{ background:#22c55e; color:#fff; }
+         /* ================= Hero layout ================= */ 
+         .hero{ height:calc(100% - 90px); display:grid; grid-template-columns:25% 75%; } 
+         /* left text */ 
+         .hero-left{ padding:90px 30px 0 60px; max-width:340px; }
+          .hero-left h1{ font-size:34px; line-height:1.25; font-weight:700; margin-bottom:14px; } 
+          .hero-left p{ font-size:13px; line-height:1.6; color:#666; margin-bottom:18px; max-width:280px; }
+           .hero-left button{ background:#22c55e; border:none; color:#fff; padding:10px 18px; border-radius:8px; font-weight:600; font-size:13px; cursor:pointer; box-shadow: #16a34a; } 
+           /* right image */
+            .hero-right{ position:relative; overflow:visible; }
+             .hero-right img{ position:absolute; right:-2em; bottom:-140px; width:95%; height:125%; object-fit:contain; pointer-events:none; } 
+             /* ======================================================= LOGIN / SIGNUP POPUP ======================================================= */
+              .auth-overlay{ position:fixed; inset:0; background:rgba(0,0,0,.35); display:none; align-items:center; justify-content:center; z-index:2000; } 
+              /* ---- form card (PURE WHITE) ---- */ 
+              .auth-box{ width:380px; background:#ffffff;
+                 /* white background */ padding:28px 26px;
+                  border-radius:18px; box-shadow:0 25px 60px rgba(0,0,0,.2); }
+                   /* header with image + title */ 
+                   .auth-header{ display:flex; align-items:center; gap:12px; margin-bottom:14px; } 
+                   .auth-header h3{ font-size:22px; font-weight:800; color:#14532d; } 
+                   /* animated image near heading (login) */ 
+                   .auth-anim{ width:80px; height:80px; object-fit:contain;
+                     /* animation:floatIcon 2.2s ease-in-out infinite; */ }
+                      /* animated image near heading (signup – bigger) */
+                       .signup-anim{ width:130px; height:130px; object-fit:contain; 
+                        /* animation:floatIcon 2.2s ease-in-out infinite; */ }
+                         /* inputs */ 
+                         .auth-box input{ width:100%; padding:12px 14px; margin-bottom:12px; border-radius:10px; border:1.5px solid #d1d5db; font-size:13px; background:#ffffff; outline:none; transition:.2s; } 
+                         .auth-box input:focus{ border-color:#22c55e; box-shadow:0 0 0 3px rgba(34,197,94,.15); } 
+                         /* submit button */ .auth-box button[type=submit]{ margin-top:6px; width:100%; padding:12px; border:none; border-radius:10px; background:linear-gradient(135deg,#22c55e,#16a34a); color:white; font-weight:800; letter-spacing:.3px; cursor:pointer; transition:.25s; }
+                          .auth-box button[type=submit]:hover{ transform:translateY(-2px); box-shadow:0 12px 25px rgba(34,197,94,.35); } /* bottom switch text */ 
+                          .auth-switch{ margin-top:14px; font-size:13px; text-align:center; color:#166534; }
+                           .auth-switch span{ color:#16a34a; font-weight:800; cursor:pointer; } 
+                           
+                           .auth-switch span:hover{ text-decoration:underline; } /* floating animation */ 
+                           @keyframes floatIcon{ 0%{ transform:translateY(0); } 
+                           50%{ transform:translateY(-6px); } 100%{ transform:translateY(0); } }
+                            .auth-msg{ margin-bottom:10px; }
+                             .msg{ padding:10px 12px; border-radius:8px; font-size:14px; margin-bottom:6px; } 
+                             .msg.error{ background:#fee2e2; color:#991b1b; }
+                              .msg.success{ background:#dcfce7; color:#166534; }

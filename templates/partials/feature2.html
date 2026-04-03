@@ -1,0 +1,303 @@
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+<style>
+
+body{
+font-family:Segoe UI;
+background:#f4f6f9;
+padding:40px;
+display:flex;
+justify-content:center;
+}
+
+.container{
+width:600px;
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+
+.upload-box{
+border:2px dashed #ccc;
+padding:35px;
+text-align:center;
+border-radius:10px;
+cursor:pointer;
+}
+
+.upload-box i{
+font-size:35px;
+color:#888;
+margin-bottom:10px;
+}
+
+.upload-box p{
+color:#555;
+margin:5px 0;
+}
+
+#feature2Preview{
+margin-top:15px;
+max-width:200px;
+border-radius:10px;
+}
+
+.detect-btn{
+margin-top:20px;
+width:100%;
+padding:12px;
+border:none;
+background:black;
+color:white;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.result-box{
+margin-top:25px;
+padding:20px;
+border-radius:12px;
+background:#fafafa;
+}
+
+.analysis-title{
+color:#d32f2f;
+font-weight:600;
+margin-bottom:10px;
+}
+
+.disease-row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.disease-name{
+font-size:22px;
+font-weight:700;
+}
+
+.confidence{
+color:#2e7d32;
+font-weight:600;
+}
+
+.progress{
+height:8px;
+background:#ddd;
+border-radius:6px;
+margin:10px 0;
+}
+
+.progress-bar{
+height:100%;
+background:black;
+border-radius:6px;
+}
+
+.section{
+margin-top:15px;
+padding:14px;
+border-radius:10px;
+}
+
+.treatment{
+background:#e8f5e9;
+}
+
+.prevention{
+background:#e3f2fd;
+}
+
+.buttons{
+display:flex;
+gap:10px;
+margin-top:20px;
+}
+
+.buttons button{
+flex:1;
+padding:10px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.another{
+background:#eee;
+}
+
+.save{
+background:black;
+color:white;
+}
+
+.tips{
+margin-top:25px;
+padding:15px;
+background:#ffffff;
+border-radius:10px;
+}
+
+.tips ul{
+padding-left:18px;
+}
+
+</style>
+
+<div class="container">
+
+<p><i class="fas fa-camera"></i> Upload Plant Leaf Image</p>
+<p>Upload a clear photo of the affected plant or area</p>
+
+<form id="feature2Form" enctype="multipart/form-data">
+
+<div class="upload-box">
+
+<i class="fa-solid fa-upload"></i>
+
+<p><b>Drag and drop an image here</b></p>
+
+<p>Supports JPG, PNG files</p>
+
+<input type="file" name="image" required onchange="previewFeature2(event)">
+
+</div>
+
+<img id="feature2Preview" style="display:none">
+
+<button class="detect-btn" id="analyzeBtn">Analyze Image</button>
+
+</form>
+
+<div id="feature2Result" class="result-box" style="display:none"></div>
+
+<div class="tips" id="tipsSection">
+
+<h3>💡 Tips for Better Analysis</h3>
+
+<ul>
+<li>Take photos in good natural lighting</li>
+<li>Focus on the affected area</li>
+<li>Ensure the image is clear</li>
+<li>Include some healthy parts</li>
+<li>Avoid shadows</li>
+</ul>
+
+</div>
+
+</div>
+
+<script>
+
+document.getElementById("feature2Form").addEventListener("submit", async function(e){
+
+e.preventDefault()
+
+const btn=document.getElementById("analyzeBtn")
+
+btn.innerHTML="🔍 Analyzing..."
+btn.disabled=true
+
+const formData=new FormData(this)
+
+const res=await fetch("/run-feature2",{
+method:"POST",
+body:formData
+})
+
+const data=await res.json()
+
+const box=document.getElementById("feature2Result")
+const tips=document.getElementById("tipsSection")
+
+tips.style.display="none"
+box.style.display="block"
+
+btn.innerHTML="Analyze Image"
+btn.disabled=false
+
+if(data.error){
+
+box.innerHTML=data.error
+
+}else{
+
+box.innerHTML=`
+
+<div class="analysis-title">⚠ Analysis Results</div>
+
+<div class="disease-row">
+
+<div class="disease-name">${data.prediction}</div>
+
+<div class="confidence">           ${data.confidence}% Confidence</div>
+
+</div>
+
+<div class="progress">
+<div class="progress-bar" style="width:${data.confidence}%"></div>
+</div>
+
+<div class="section treatment">
+
+<b>🌿 Treatment</b><br>
+
+Apply fungicides containing chlorothalonil,
+mancozeb, or azoxystrobin.
+Remove infected leaves and improve air circulation.
+
+</div>
+
+<div class="section prevention">
+
+<b>🛡 Prevention</b><br>
+
+Mulch around plants, water at soil level,
+ensure adequate plant spacing,
+and maintain proper plant nutrition.
+
+</div>
+
+<div class="buttons">
+
+
+</div>
+
+`
+
+Toastify({
+
+text:"✔ Disease detected: "+data.prediction,
+duration:3500,
+gravity:"top",
+position:"right",
+backgroundColor:"white",
+style:{
+color:"black",
+border:"1px solid #ddd"
+}
+
+}).showToast()
+
+}
+
+})
+
+function previewFeature2(event){
+
+const img=document.getElementById("feature2Preview")
+
+img.src=URL.createObjectURL(event.target.files[0])
+
+img.style.display="block"
+
+}
+
+</script>

@@ -1,0 +1,65 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+ <meta charset="UTF-8">
+ <title>KisanMitra</title> 
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+ 
+ <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}"> 
+</head> 
+<body>
+     <div class="page-frame">
+         <nav>
+             <div class="logo-container"> <h1>🌾</h1> 
+               <div>
+                <div class="logo">KisanMitra</div>
+                <p class="tagline" style="font-size: 13px;">Your Smart Farming Companion</p></div>
+            </div> <!-- <div class="logo">KisanMitra</div> --> <ul>
+                 <li onclick="window.location.href='/about'">About</li> 
+                 <li onclick="window.location.href='/solutions'">Our solutions</li>
+                  <li onclick="window.location.href='/impact'">Impact</li>
+                   <li onclick="window.location.href='/market'">market</li> 
+                   <li onclick="window.location.href='/contact'">Contact us</li>
+                 </ul> <div class="nav-btns"> 
+                    <button onclick="openAuth('login')">Log in</button>
+                     <button class="signup" onclick="openAuth('signup')">Sign up</button> 
+                    </div> </nav> <section class="hero">
+                         <div class="hero-left"> 
+                            <h1>Transforming farming for a greener world</h1>
+                             <p> Join the movement towards greener agriculture. Discover smart solutions for farmers and sustainable crops. </p> 
+                             <button onclick="window.location.href='/solutions'">Go green</button>
+                             </div> <div class="hero-right">
+                                 <img src="{{ url_for('static', filename='Untitled design.png') }}">
+                                 </div> </section> </div> <!-- ================= LOGIN / SIGNUP POPUP ================= --> 
+                                 <div class="auth-overlay" id="authBox"> 
+                                    <div class="auth-box"> <!-- ✅ flash messages --> 
+                                        {% set msgs = get_flashed_messages(with_categories=true) %} {% if msgs %} 
+                                        <div class="auth-msg"> {% for cat,msg in msgs %} 
+                                            <div class="msg {{cat}}">{{msg}}</div> {% endfor %}
+                                         </div> {% endif %} <!-- LOGIN FORM --> 
+                                         <form id="loginForm" method="POST" action="/"> <div class="auth-header">
+                                             <img src="{{ url_for('static', filename='graphiImage-1761812779564-810648774.webp') }}" class="auth-anim"> 
+                                             <h3>Farmer Login</h3> </div> 
+                                             <input type="hidden" name="action" value="login">
+                                              <input name="username" placeholder="Username" required>
+                                               <input name="password" type="password" placeholder="Password" required> 
+                                               <button type="submit">Login</button> 
+                                               <p class="auth-switch"> Don’t have an account? 
+                                                <span onclick="showSignup()">Sign up</span>
+                                             </p> </form> <!-- SIGNUP FORM -->
+                                              <form id="signupForm" method="POST" action="/" style="display:none">
+                                                 <div class="auth-header"> 
+                                                    <img src="{{ url_for('static', filename='indian-farmer-bends-weed-young-crop-with-hand-hoe-vector-rural-agriculture-scene-showing-field_549515-2077.avif') }}" class="signup-anim">
+                                                     <h3>Create Farmer Account</h3> 
+                                                    </div> <input type="hidden" name="action" value="register"> 
+                                                    <input name="username" placeholder="Username" required>
+                                                     <input name="password" type="password" placeholder="Password" required> 
+                                                     <button type="submit">Create account</button>
+                                                      <p class="auth-switch"> Already have an account?
+                                                         <span onclick="showLogin()">Login</span>
+                                                         </p> </form> </div> </div>
+                                                          <script> const overlay = document.getElementById("authBox"); 
+                                                          function openAuth(type){ overlay.style.display = "flex"; if(type === "signup"){ showSignup(); }else{ showLogin(); } } overlay.addEventListener("click", e=>{ if(e.target === overlay){ overlay.style.display = "none"; } }); 
+                                                          function showLogin(){ document.getElementById("loginForm").style.display = "block"; document.getElementById("signupForm").style.display = "none"; } 
+                                                          function showSignup(){ document.getElementById("loginForm").style.display = "none"; document.getElementById("signupForm").style.display = "block"; } </script> <!-- ✅ reopen popup automatically when message exists --> {% if msgs %}
+                                                           <script> document.addEventListener("DOMContentLoaded", function () { openAuth('login'); }); </script> {% endif %} </body> </html>

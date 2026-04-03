@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact – KisanMitra</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='contact.css') }}">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    color:#333;
+}
+
+/* SUCCESS MESSAGE */
+#success-box{
+    display:none;
+    position:fixed;
+    top:20px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#e8f5e9;
+    color:#2e7d32;
+    padding:15px 25px;
+    border-radius:8px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.navbar ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.navbar ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+/* HERO */
+.contact-hero{
+    background:#d8ebe1;
+    padding:80px;
+    text-align:center;
+}
+
+.contact-hero h1{
+    font-size:48px;
+    color:#355e45;
+}
+
+/* CONTACT INFO */
+.contact-info{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    padding:60px;
+    text-align:center;
+}
+
+.info-box i{
+    font-size:30px;
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+/* CHATBOT SECTION */
+.contact-form{
+    padding:60px 10%;
+    text-align:center;
+}
+
+.contact-form h2{
+    margin-bottom:30px;
+    color:#2e7d32;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+/* CHAT UI */
+.chat-box{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    height:320px;
+    overflow-y:auto;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+.footer{
+    background:#1b5e20;
+    color:white;
+    padding:40px 10%;
+}
+
+.footer-content{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.footer img{
+    width:70px;
+    margin:5px;
+    border-radius:4px;
+}
+
+.copyright{
+    text-align:center;
+    margin-top:20px;
+    font-size:14px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- SUCCESS MESSAGE -->
+<div id="success-box">
+🤖 Welcome to KisanMitra Assistant!
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<div class="logo" style="font-size:25px;font-weight:bold;">🌾KisanMitra</div>
+
+<ul>
+<li><a href="{{ url_for('index') }}">Home</a></li>
+<li><a href="{{ url_for('about') }}">About</a></li>
+<li><a href="{{ url_for('impact') }}">Impact</a></li>
+<li><a href="{{ url_for('solutions') }}">Solutions</a></li>
+<li onclick="window.location.href='/market'" style="font-weight:bold; cursor:pointer;">Market</li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="contact-hero">
+<h1>Contact Us</h1>
+</section>
+
+<!-- CONTACT INFO -->
+<section class="contact-info">
+
+<div class="info-box">
+<i class="fa-solid fa-location-dot"></i>
+<h3>Address</h3>
+<p>Agriculture Innovation Center<br>Hyderabad, Telangana</p>
+</div>
+
+<div class="info-box">
+<i class="fa-solid fa-envelope"></i>
+<h3>Email Address</h3>
+<p>support@kisanmitra.com<br>info@kisanmitra.com</p>
+</div>
+
+<div class="info-box">
+<i class="fa-solid fa-phone"></i>
+<h3>Phone</h3>
+<p>+91 98765 43210<br>+91 91234 56789</p>
+</div>
+
+</section>
+
+<!-- 🤖 CHATBOT ONLY -->
+<section class="contact-form">
+
+<h2>Ask KisanMitra AI Assistant 🌾</h2>
+
+<div id="chatUI" style="max-width:700px; margin:auto;">
+
+<div class="chat-box" id="chatBox">
+<p><b>🤖 KisanMitra:</b> Hello! I'm your agricultural assistant.</p>
+</div>
+
+<div style="display:flex; margin-top:15px;">
+<input type="text" id="userInput" placeholder="Ask your question..." style="flex:1; padding:10px;">
+<button onclick="sendMessage()">➤</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- MAP -->
+<section class="map">
+<iframe src="https://www.google.com/maps?q=Hyderabad&output=embed"
+width="100%" height="300" style="border:0;" loading="lazy">
+</iframe>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<div class="footer-content">
+
+<div>
+<h3>🌾KisanMitra</h3><br>
+<p>Smart farming solutions using AI and ML.</p>
+<p>Recommend best crops using soil & weather data.</p>
+<p>Uses real-time weather based on location.</p>
+<p>Detect plant diseases using ML models.</p>
+<p>Provides live updates on agriculture news and market trends.</p>
+<p>provides live market price information from mandis</p>
+<p>Chatbot for answering  agricultural queries 24/7</p>
+</div>
+
+<div>
+<h4 style="font-size: 20px;">Products</h4>
+<p>Crop Recommendation<br>Disease Detection<br>Weather Advice<br>Chatbot<br>Live News<br>Live market prices</p>
+</div>
+
+<div style="width:200px;">
+<h4 style="font-size: 20px;">Gallery</h4>
+<img src="{{ url_for('static', filename='wheat-farm-logo-free-vector.jpg') }}">
+<img src="{{ url_for('static', filename='images (2).jpg') }}">
+<img src="{{url_for('static',filename='sprout-leaf-inside-abstract-water-drop-shape-vector-icon-logo-design-agriculture-food-crop-hydroponic-nursery-farm-185134001.webp')}}">
+<img src="{{ url_for('static', filename='images (3).jpg') }}">
+</div>
+
+</div>
+
+<p class="copyright">© 2026 KisanMitra</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+function sendMessage(){
+    let input = document.getElementById("userInput");
+    let message = input.value;
+
+    if(message.trim() === "") return;
+
+    let chatBox = document.getElementById("chatBox");
+
+    chatBox.innerHTML += `<p><b>👤 You:</b> ${message}</p>`;
+
+    fetch("/chat", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ message: message })
+    })
+    .then(res => res.json())
+    .then(data => {
+        chatBox.innerHTML += `<p><b>🤖 KisanMitra:</b> ${data.reply}</p>`;
+        chatBox.scrollTop = chatBox.scrollHeight;
+    });
+
+    input.value = "";
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About – KisanMitra</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+body{
+    min-height:100vh;
+    background:#fff;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    height:80px;
+    padding:0 60px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.logo-container{
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+.tagline{
+    font-size:12px;
+    color:#16a34a;
+    margin-top:2px;
+    font-weight:500;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav li{
+    cursor:pointer;
+    font-weight:lighter;
+    color:#333;
+    transition:.2s;
+    font-size: 17px;
+}
+
+nav li:hover{
+    color:#16a34a;
+}
+
+/* ================= PAGE ================= */
+
+.about-card{
+    width:100%;
+    padding:30px 60px;
+}
+
+/* header */
+
+.header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.header h1{
+    color:#000;
+    font-size:32px;
+}
+
+.header p{
+    color:#555;
+    margin-top:6px;
+    font-size:22px;
+}
+
+/* sections */
+
+.section{
+    margin-bottom:50px;
+}
+
+.section h2{
+    color:#15803d;
+    font-size:24px;
+    margin-bottom:16px;
+}
+
+.section h2::after{
+    content:"";
+    display:block;
+    width:80px;
+    height:3px;
+    background:#16a34a;
+    margin-top:6px;
+    border-radius:2px;
+}
+
+/* split layout */
+
+.split-section{
+    display:flex;
+    gap:30px;
+}
+
+.about-section .split-img,
+.about-section .split-text{
+    flex:0 0 50%;
+    max-width:50%;
+}
+
+.about-section .split-img img{
+    width:85%;
+    height:380px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+/* FEATURES */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:22px;
+}
+
+.feature-box{
+    background:#f8fafc;
+    border-radius:14px;
+    padding:18px;
+    text-align:center;
+    border:1px solid #e5e7eb;
+    transition:.3s;
+}
+
+.feature-box:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.feature-box img{
+    width:100%;
+    height:140px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.feature-box h3{
+    color:#166534;
+    font-size:18px;
+    margin-bottom:6px;
+}
+
+.feature-box p{
+    font-size:16px;
+    color:#444;
+}
+
+/* WHY SECTION */
+
+.why-section .split-img,
+.why-section .split-text{
+    flex:0 0 50%;
+    max-width:50%;
+}
+
+.why-section .split-img img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+/* button */
+
+.back-btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:12px 24px;
+    background:#16a34a;
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* responsive */
+
+@media(max-width:900px){
+.split-section{
+    flex-direction:column;
+}
+
+.about-section .split-img,
+.about-section .split-text,
+.why-section .split-img,
+.why-section .split-text{
+    max-width:100%;
+    flex:0 0 100%;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+    <div class="logo-container">
+        <h1>🌾</h1>
+        <div>
+        <div class="logo">KisanMitra</div>
+      <p class="tagline">Your Smart Farming Companion</p>
+      </div>
+    </div>
+    <ul>
+        <li onclick="window.location.href='/'">Home</li>
+        <li onclick="window.location.href='/solutions'">Our solutions</li>
+           <li onclick="window.location.href='/impact'">impact</li>
+        <li onclick="window.location.href='/market'">market</li>
+        <li><a href="{{ url_for('contact') }}" style="color: black;text-decoration: none;">Contact</a></li>
+     
+    </ul>
+</nav>
+
+
+<div class="about-card">
+
+<!-- Header -->
+
+<!-- About Section -->
+<div class="section about-section">
+
+<h2>About Our Platform</h2>
+
+<div class="split-section">
+
+<div class="split-img">
+<img src="{{ url_for('static', filename='vector-farmer-man-carrying-rice-harvest_844724-4864.avif') }}">
+</div>
+
+<div class="split-text">
+<p style="color:#444; line-height:1.7; font-size:17px; text-align:justify;">
+KisanMitra is an AI-powered agricultural support platform designed to help farmers make smarter and more informed decisions using modern technology.
+KisanMitra uses location-based technology to analyze environmental conditions like temperature, humidity, and rainfall by detecting the user’s latitude and longitude. 
+These values are compared with a dataset to recommend crops that are most suitable for the current season and region.
+The platform also includes a plant disease detection system where farmers can upload an image of an affected leaf.
+ Using machine learning, the system identifies the disease and provides predictions with confidence levels, enabling early action and reducing crop damage. 
+ Additionally, KisanMitra offers a smart crop prediction feature where farmers can input soil nutrients such as nitrogen, phosphorus, potassium, along with environmental factors like temperature, humidity, rainfall, and pH. 
+ Based on these inputs, the system suggests the most suitable crop using trained data.
+To further assist farmers, KisanMitra includes an AI chatbot that provides instant answers to farming-related questions.
+The platform also provides live market price information from mandis.
+ In addition, KisanMitra delivers the latest agriculture news
+</div>
+
+</div>
+</div>
+
+<!-- What We Do -->
+<div class="section">
+<h2>What We Do</h2>
+
+<div class="features">
+
+<div class="feature-box">
+<img src="{{ url_for('static', filename='17485122018webp.jpg') }}">
+<h3>🌱 Crop Recommendation</h3>
+<p>Recommend best crops using soil & weather data.</p>
+</div>
+
+<div class="feature-box">
+<img src="{{ url_for('static', filename='63-min.jpg') }}">
+<h3>📍 Location Based Prediction</h3>
+<p>Uses real-time weather based on location.</p>
+</div>
+
+<div class="feature-box">
+<img src="{{ url_for('static', filename='maxresdefault.jpg') }}">
+<h3>🍃 Plant Disease Detection</h3>
+<p>Detect plant diseases using ML models.</p>
+</div>
+
+</div>
+</div>
+
+<!-- Why Section -->
+<div class="section why-section">
+
+<h2>Why KisanMitra?</h2>
+
+<div class="split-section">
+
+<div class="split-text">
+<p style="text-align:justify; color:#444; font-size:17px;line-height: 1.7";>
+KisanMitra is designed to solve the major challenges faced by farmers by combining traditional farming knowledge with modern technology. Many farmers struggle with choosing the right crop, identifying diseases early, understanding market prices, and accessing reliable information. KisanMitra addresses these problems by providing data-driven recommendations, real-time updates, and AI-powered assistance in a simple and accessible way. By using features like environment-based crop suggestions, disease detection through images, smart crop prediction, live mandi prices, and an AI chatbot, farmers can make informed decisions quickly and efficiently. This not only helps in increasing crop yield and reducing losses but also improves profitability. KisanMitra aims to empower farmers with the right knowledge at the right time, making agriculture smarter, more efficient, and sustainable.
+</p>
+</div>
+
+<div class="split-img">
+<img src="{{ url_for('static', filename='cartoon-illustration-field-crops-with-blue-sky-clouds-generative-ai_1034064-8716.avif') }}">
+</div>
+
+</div>
+</div>
+
+<a href="{{ url_for('index') }}" class="back-btn">⬅ Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>
